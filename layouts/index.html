@@ -66,35 +66,49 @@
         background: #c2c880;
         box-shadow: 0 0 8px #b4c37f60;
       }
-      .projects {
+      .lists {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 56px;
         padding: 0 40px 36px;
-        max-width: 760px;
+        max-width: 1400px;
         font-size: 18px;
         line-height: 1.4;
         text-shadow: 0 1px 4px #000, 0 0 12px #00000080;
       }
-      .projects p { margin: 0 0 20px; color: #e6dfc9; }
-      .projects .desc { color: #b5b29d; }
-      .projects a {
-        color: #ddcb88;
-        text-decoration: none;
+      .lists p { margin: 0 0 20px; color: #e6dfc9; }
+      .lists section p:last-child { margin-bottom: 0; }
+      .lists .desc { color: #b5b29d; }
+      .lists a, .lists .label {
         border: 1px solid #8c8b6f40;
         background: #12161299;
         padding: 3px 8px;
         margin: -3px 0;
+        white-space: nowrap;
       }
-      .projects a:hover {
+      .lists a {
+        color: #ddcb88;
+        text-decoration: none;
+      }
+      .lists .label {
+        color: #e6dfc9;
+        border-color: #8c8b6f30;
+      }
+      .lists a:hover {
         color: #191810;
         background: #dacf96;
         border-color: #dacf96;
         text-shadow: none;
       }
+      @media (max-width: 900px) {
+        .lists { grid-template-columns: 1fr; }
+      }
       @media (max-width: 640px) {
         header { padding: 22px 20px; }
         .time { font-size: 18px; }
         .zone { display: none; }
-        .projects { padding: 0 20px 24px; font-size: 15px; }
-        .projects p { margin-bottom: 16px; }
+        .lists { padding: 0 20px 24px; gap: 28px; font-size: 15px; }
+        .lists p { margin-bottom: 16px; }
         .scene canvas, .poster { object-position: 59% 50%; }
       }
     </style>
@@ -109,12 +123,19 @@
       <header>
         <div class="time"><span class="dot"></span><span id="clock">--:--</span><span class="zone">NEW YORK</span></div>
       </header>
-      <section class="projects">
-        <p>Projects:</p>
-        <p><a href="https://unitedmasters.com" target="_blank" rel="noopener">UnitedMasters ↗</a> <span class="desc">independent music distribution</span></p>
-        <p><a href="https://paperchain.com" target="_blank" rel="noopener">Paperchain ↗</a> <span class="desc">instant streaming payments (acquired)</span></p>
-        <p><a href="https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319" target="_blank" rel="noopener">Sublime To Do ↗</a> <span class="desc">download on app store</span></p>
-      </section>
+      <div class="lists">
+        <section>
+          <p>Work:</p>
+          <p><a href="https://unitedmasters.com" target="_blank" rel="noopener">UnitedMasters ↗</a> <span class="desc">independent music distribution</span></p>
+          <p><a href="https://paperchain.com" target="_blank" rel="noopener">Paperchain ↗</a> <span class="desc">instant streaming payments (acquired)</span></p>
+          <p><span class="label">Datalicious</span> <span class="desc">media attribution and data platform (acquired)</span></p>
+        </section>
+        <section>
+          <p>Projects:</p>
+          <p><a href="https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319" target="_blank" rel="noopener">Sublime To Do ↗</a> <span class="desc">download on app store</span></p>
+          <p><a href="https://rezolvernyc.com" target="_blank" rel="noopener">Rezolver ↗</a> <span class="desc">Building maintenance. Rebuilt to get better with every job.</span></p>
+        </section>
+      </div>
     </main>
     <script>
       (function () {
