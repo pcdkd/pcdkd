@@ -1,5 +1,5 @@
 [build]
-  command = "mkdir -p dist/.well-known && cp layouts/index.html dist/index.html && cp static/skyline-768.png dist/skyline-768.png && cp static/.well-known/nostr.json dist/.well-known/nostr.json"
+  command = "mkdir -p dist/.well-known && cp layouts/index.html dist/index.html && cp static/skyline-768.png dist/skyline-768.png && cp static/.well-known/nostr.json dist/.well-known/nostr.json && cp static/llms.txt dist/llms.txt && cp static/robots.txt dist/robots.txt && cp static/sitemap.xml dist/sitemap.xml"
   publish = "dist"
 
 # The skyline image is served under a versioned name so it can be cached for a year.
@@ -8,3 +8,8 @@
   for = "/skyline-*.png"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"

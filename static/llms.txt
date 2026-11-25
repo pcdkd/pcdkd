@@ -1,0 +1,19 @@
+# Daniel Dewar
+
+> Personal website of Daniel Dewar (pcdkd), based in New York.
+
+## Work
+
+- [UnitedMasters](https://unitedmasters.com): Independent music distribution.
+- [Paperchain](https://paperchain.com): Instant streaming payments (acquired).
+- Datalicious: Media attribution and data platform (acquired).
+
+## Projects
+
+- [Sublime To Do](https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319): Focused tasks iOS app (available on the App Store).
+- [Rezolver](https://rezolvernyc.com): Building maintenance. Rebuilt to get better with every job.
+
+## Site
+
+- Homepage: https://pcdkd.fyi/
+- Nostr NIP-05: https://pcdkd.fyi/.well-known/nostr.json

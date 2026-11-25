@@ -2,9 +2,82 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>daniel dewar website</title>
+    <title>Daniel Dewar</title>
     <meta name="viewport" content="initial-scale=1.0, width=device-width" />
+    <meta name="description" content="Daniel Dewar (pcdkd) — New York. Work: UnitedMasters, Paperchain (acquired), Datalicious (acquired). Projects: Sublime To Do, Rezolver." />
+    <link rel="canonical" href="https://pcdkd.fyi/" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly summary" />
     <link rel="shortcut icon" href="/favicon.ico" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pcdkd.fyi/" />
+    <meta property="og:title" content="Daniel Dewar" />
+    <meta property="og:description" content="Daniel Dewar (pcdkd) — New York. Work: UnitedMasters, Paperchain, Datalicious. Projects: Sublime To Do, Rezolver." />
+    <meta property="og:image" content="https://pcdkd.fyi/skyline-768.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Daniel Dewar" />
+    <meta name="twitter:description" content="Daniel Dewar (pcdkd) — New York. Work: UnitedMasters, Paperchain, Datalicious. Projects: Sublime To Do, Rezolver." />
+    <meta name="twitter:image" content="https://pcdkd.fyi/skyline-768.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://pcdkd.fyi/#website",
+            "url": "https://pcdkd.fyi/",
+            "name": "Daniel Dewar",
+            "description": "Personal website of Daniel Dewar (pcdkd) in New York.",
+            "author": { "@id": "https://pcdkd.fyi/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://pcdkd.fyi/#person",
+            "name": "Daniel Dewar",
+            "alternateName": "pcdkd",
+            "url": "https://pcdkd.fyi/",
+            "homeLocation": {
+              "@type": "Place",
+              "name": "New York, NY"
+            },
+            "affiliation": [
+              {
+                "@type": "Organization",
+                "name": "UnitedMasters",
+                "url": "https://unitedmasters.com",
+                "description": "Independent music distribution"
+              },
+              {
+                "@type": "Organization",
+                "name": "Paperchain",
+                "url": "https://paperchain.com",
+                "description": "Instant streaming payments (acquired)"
+              },
+              {
+                "@type": "Organization",
+                "name": "Datalicious",
+                "description": "Media attribution and data platform (acquired)"
+              }
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Sublime To Do",
+            "operatingSystem": "iOS",
+            "applicationCategory": "ProductivityApplication",
+            "url": "https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319",
+            "description": "Focused tasks app on the App Store",
+            "author": { "@id": "https://pcdkd.fyi/#person" }
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Rezolver",
+            "url": "https://rezolvernyc.com",
+            "description": "Building maintenance. Rebuilt to get better with every job.",
+            "author": { "@id": "https://pcdkd.fyi/#person" }
+          }
+        ]
+      }
+    </script>
     <style>
       * { box-sizing: border-box; }
       html, body { height: 100%; }
@@ -66,6 +139,17 @@
         background: #c2c880;
         box-shadow: 0 0 8px #b4c37f60;
       }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
       .lists {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -76,8 +160,19 @@
         line-height: 1.4;
         text-shadow: 0 1px 4px #000, 0 0 12px #00000080;
       }
-      .lists p { margin: 0 0 20px; color: #e6dfc9; }
-      .lists section p:last-child { margin-bottom: 0; }
+      .lists h2 {
+        margin: 0 0 20px;
+        font-size: inherit;
+        font-weight: normal;
+        color: #e6dfc9;
+      }
+      .lists ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .lists li { margin: 0 0 20px; color: #e6dfc9; }
+      .lists li:last-child { margin-bottom: 0; }
       .lists .desc { color: #b5b29d; }
       .lists a, .lists .label {
         border: 1px solid #8c8b6f40;
@@ -108,7 +203,8 @@
         .time { font-size: 18px; }
         .zone { display: none; }
         .lists { padding: 0 20px 24px; gap: 28px; font-size: 15px; }
-        .lists p { margin-bottom: 16px; }
+        .lists h2, .lists li { margin-bottom: 16px; }
+        .lists li:last-child { margin-bottom: 0; }
         .scene canvas, .poster { object-position: 59% 50%; }
       }
     </style>
@@ -121,19 +217,24 @@
         <div class="shade"></div>
       </div>
       <header>
+        <h1 class="sr-only">Daniel Dewar</h1>
         <div class="time"><span class="dot"></span><span id="clock">--:--</span><span class="zone">NEW YORK</span></div>
       </header>
       <div class="lists">
-        <section>
-          <p>Work:</p>
-          <p><a href="https://unitedmasters.com" target="_blank" rel="noopener">UnitedMasters ↗</a> <span class="desc">independent music distribution</span></p>
-          <p><a href="https://paperchain.com" target="_blank" rel="noopener">Paperchain ↗</a> <span class="desc">instant streaming payments (acquired)</span></p>
-          <p><span class="label">Datalicious</span> <span class="desc">media attribution and data platform (acquired)</span></p>
+        <section aria-labelledby="work-heading">
+          <h2 id="work-heading">Work:</h2>
+          <ul>
+            <li><a href="https://unitedmasters.com" target="_blank" rel="noopener">UnitedMasters ↗</a> <span class="desc">independent music distribution</span></li>
+            <li><a href="https://paperchain.com" target="_blank" rel="noopener">Paperchain ↗</a> <span class="desc">instant streaming payments (acquired)</span></li>
+            <li><span class="label">Datalicious</span> <span class="desc">media attribution and data platform (acquired)</span></li>
+          </ul>
         </section>
-        <section>
-          <p>Projects:</p>
-          <p><a href="https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319" target="_blank" rel="noopener">Sublime To Do ↗</a> <span class="desc">download on app store</span></p>
-          <p><a href="https://rezolvernyc.com" target="_blank" rel="noopener">Rezolver ↗</a> <span class="desc">Building maintenance. Rebuilt to get better with every job.</span></p>
+        <section aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Projects:</h2>
+          <ul>
+            <li><a href="https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319" target="_blank" rel="noopener">Sublime To Do ↗</a> <span class="desc">download on app store</span></li>
+            <li><a href="https://rezolvernyc.com" target="_blank" rel="noopener">Rezolver ↗</a> <span class="desc">Building maintenance. Rebuilt to get better with every job.</span></li>
+          </ul>
         </section>
       </div>
     </main>
