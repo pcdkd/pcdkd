@@ -12,6 +12,7 @@
 
 - [Sublime To Do](https://apps.apple.com/us/app/sublime-to-do-focused-tasks/id6739552319): Focused tasks iOS app (available on the App Store).
 - [Rezolver](https://rezolvernyc.com): Building maintenance. Rebuilt to get better with every job.
+- [Ceris](https://ceris.fyi): Serverless execution layer for mathematical optimization.
 
 ## Site
 
